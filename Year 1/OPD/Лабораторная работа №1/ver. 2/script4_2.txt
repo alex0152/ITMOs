@@ -1,0 +1,2 @@
+cd lab0
+ls -lR lab0 | grep -e "(^|/)p[^/ ]*$| p[^/ ]*$"  | sort -rn -k2

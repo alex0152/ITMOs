@@ -1,0 +1,6 @@
+cd lab0
+rm chingling
+rm chinchou/pawniard
+rm politoed/kabutochingli*
+rmdir chinchou
+rmdir mismagius/parasect
