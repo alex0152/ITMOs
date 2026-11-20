@@ -1,0 +1,22 @@
+cd lab0
+chmod a=x,go+r,uo+w chinchou
+chmod u=rwx chinchou/kabutops
+chmod a=r,ug+w chinchou/pawniard
+chmod 700 chinchou/meowth
+chmod 044 chinchou/lillipup
+chmod go=rw,u= chingling
+chmod a=x,ug+r,g+w mismagius
+chmod a=x,u+w,o+r mismagius/granbull
+chmod go=rw,u= mismagius/mandibuzz
+chmod 317 mismagius/gigalith
+chmod a=rw,o-w mismagius/pansage
+chmod u=rx,go= mismagius/parasect
+chmod u=rwx,go= politoed
+chmod 444 politoed/alakazam
+chmod ug=wx,o= politoed/flygon
+chmod a=r,u+w politoed/tyranitar
+chmod 571 politoed/aipom
+chmod 404 politoed/kabuto
+chmod 511 politoed/marill
+chmod ug=r,o= skitty
+chmod a=r,ug+w toxicroak
