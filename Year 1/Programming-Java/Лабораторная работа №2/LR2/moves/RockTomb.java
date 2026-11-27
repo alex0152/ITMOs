@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 //	Lowers opponent's Speed.
 public final class RockTomb extends PhysicalMove {
     public RockTomb() {
-        int POWER = 60;
-        double ACCURACY = 0.95;
-        super(Type.ROCK, POWER, ACCURACY);
+        super();
+        this.type = Type.ROCK;
+        this.power = 60;
+        this.accuracy = 0.95;
     }
 
     @Override public void applyOppEffects(Pokemon p) {

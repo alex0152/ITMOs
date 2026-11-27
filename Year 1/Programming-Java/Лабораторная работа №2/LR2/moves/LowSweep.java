@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 //	Lowers opponent's Speed.
 public final class LowSweep extends PhysicalMove {
     public LowSweep() {
-        int POWER = 65;
-        double ACCURACY = 1.0;
-        super(Type.FIGHTING, POWER, ACCURACY);
+        super();
+        this.type = Type.FIGHTING;
+        this.power = 65;
+        this.accuracy = 1.0;
     }
 
     @Override public void applyOppEffects(Pokemon p) {

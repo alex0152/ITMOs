@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 //	Power doubles if user is burned, poisoned, or paralyzed.
 public final class Facade extends PhysicalMove {
     public Facade() {
-        int POWER = 70;
-        double ACCURACY = 1.0;
-        super(Type.NORMAL, POWER, ACCURACY);
+        super();
+        this.type = Type.NORMAL;
+        this.power = 70;
+        this.accuracy = 1.0;
     }
 
     @Override public void applySelfEffects(Pokemon p) {

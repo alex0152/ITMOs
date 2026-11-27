@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 // Don't have effects	
 public final class HydroPump extends SpecialMove {
     public HydroPump() {
-        int POWER = 110;
-        double ACCURACY = 0.8;
-        super(Type.WATER, POWER, ACCURACY);
+        super();
+        this.type = Type.WATER;
+        this.power = 110;
+        this.accuracy = 0.8;
     }
 
     @Override public String describe() {

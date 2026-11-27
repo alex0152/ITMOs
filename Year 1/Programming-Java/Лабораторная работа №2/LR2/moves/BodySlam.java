@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 //	May paralyze opponent.
 public final class BodySlam extends PhysicalMove {
     public BodySlam() {
-        int POWER = 85;
-        double ACCURACY = 1.0;
-        super(Type.NORMAL, POWER, ACCURACY);
+        super();
+        this.type = Type.NORMAL;
+        this.power = 85;
+        this.accuracy = 1.0;
     }
 
     @Override public void applyOppEffects(Pokemon p) {

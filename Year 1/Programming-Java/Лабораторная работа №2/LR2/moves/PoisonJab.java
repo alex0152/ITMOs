@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 //	May poison the opponent.
 public final class PoisonJab extends PhysicalMove {
     public PoisonJab() {
-        int POWER = 80;
-        double ACCURACY = 1.0;
-        super(Type.POISON, POWER, ACCURACY);
+        super();
+        this.type = Type.POISON;
+        this.power = 80;
+        this.accuracy = 1.0;
     }
 
     @Override public void applyOppEffects(Pokemon p) {

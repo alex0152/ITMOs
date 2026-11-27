@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 //	May lower opponent's Special Defense.
 public final class FocusBlast extends SpecialMove {
     public FocusBlast() {
-        int POWER = 120;
-        double ACCURACY = 0.7;
-        super(Type.FIGHTING, POWER, ACCURACY);
+        super();
+        this.type = Type.FIGHTING;
+        this.power = 120;
+        this.accuracy = 0.7;
     }
 
     @Override public void applyOppEffects(Pokemon p) {

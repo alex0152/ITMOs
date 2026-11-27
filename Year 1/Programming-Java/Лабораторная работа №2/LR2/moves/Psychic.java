@@ -4,9 +4,10 @@ import ru.ifmo.se.pokemon.*;
 //	May lower opponent's Special Defense.
 public final class Psychic extends SpecialMove {
     public Psychic() {
-        int POWER = 90;
-        double ACCURACY = 1.0;
-        super(Type.PSYCHIC, POWER, ACCURACY);
+        super();
+        this.type = Type.PSYCHIC;
+        this.power = 90;
+        this.accuracy = 1.0;
     }
 
     @Override public void applyOppEffects(Pokemon p) {
