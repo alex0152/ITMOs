@@ -12,7 +12,8 @@ public final class AquaJet extends PhysicalMove {
         this.hits = 1;
     }
 
-    @Override public String describe() {
+    @Override 
+    public String describe() {
         return "применяет физическую атаку Aqua Jet";
     }
 }
